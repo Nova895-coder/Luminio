@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b13">
+  <title>Luminio AI — UI Preview</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand"><div class="brand-mark">✦</div><span>LUMINIO</span><span class="brand-ai">AI</span></div>
+      <button class="new-chat" id="newChat"><span>＋</span> New chat</button>
+      <div class="nav-label">WORKSPACE</div>
+      <button class="nav-item active"><span>◈</span> Chat</button>
+      <button class="nav-item"><span>⌘</span> Explore models <small>3</small></button>
+      <button class="nav-item"><span>▤</span> Library</button>
+      <div class="nav-label history-label">RECENT</div>
+      <div class="history-list" id="historyList">
+        <button class="history-item active">Ideas for my next project</button>
+        <button class="history-item">Explain quantum physics</button>
+        <button class="history-item">Website color palette</button>
+      </div>
+      <div class="sidebar-bottom">
+        <div class="upgrade-card"><div class="upgrade-icon">✧</div><strong>Unlock more with Pro</strong><p>More messages, smarter models.</p><button>Explore plans <span>↗</span></button></div>
+        <button class="profile"><div class="avatar">S</div><span><b>Subhranshu</b><small>Free plan</small></span><span class="more">···</span></button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="mobile-menu" id="menuBtn" aria-label="Open menu">☰</button>
+        <div class="crumb">Workspace <span>/</span> <b>New conversation</b></div>
+        <div class="top-actions"><span class="status-dot"></span><span class="online-label">All systems normal</span><button class="icon-btn" title="Settings">⚙</button></div>
+      </header>
+      <section class="content">
+        <div class="welcome">
+          <div class="eyebrow"><span class="spark">✦</span> YOUR AI, WITHOUT LIMITS</div>
+          <h1>What can I help<br><em>you create?</em></h1>
+          <p class="subheading">Think clearly. Explore boldly. Make something brilliant.</p>
+        </div>
+
+        <div class="model-row">
+          <button class="model-chip selected" data-model="Luminous"><span class="model-dot purple"></span><span><b>Luminous</b><small>Balanced intelligence</small></span><span class="check">✓</span></button>
+          <button class="model-chip" data-model="Luminous Flux"><span class="model-dot blue"></span><span><b>Luminous Flux</b><small>Fast responses</small></span></button>
+          <button class="model-chip" data-model="Gemini"><span class="model-dot mint"></span><span><b>Gemini</b><small>Creative reasoning</small></span></button>
+        </div>
+
+        <div class="composer-wrap">
+          <div class="composer">
+            <textarea id="prompt" rows="2" placeholder="Ask anything, or describe what you want to build..."></textarea>
+            <div class="composer-tools"><div class="left-tools"><button class="tool-btn" title="Attach file">＋</button><span class="tool-hint">Attach or drop a file</span></div><div class="right-tools"><span class="model-current" id="modelCurrent">Luminous</span><button class="send-btn" id="sendBtn" aria-label="Send message">↑</button></div></div>
+          </div>
+          <div class="composer-note">Luminio can make mistakes. Check important information.</div>
+        </div>
+
+        <div class="suggestions-title">A good place to start</div>
+        <div class="suggestions">
+          <button class="suggestion" data-prompt="Help me plan a new app from scratch"><span class="suggestion-icon violet">⌘</span><span><b>Build something</b><small>Plan an app or a project</small></span><span class="arrow">↗</span></button>
+          <button class="suggestion" data-prompt="Explain a difficult concept in simple steps"><span class="suggestion-icon cyan">◉</span><span><b>Learn something</b><small>Make complex ideas simple</small></span><span class="arrow">↗</span></button>
+          <button class="suggestion" data-prompt="Help me improve and debug my code"><span class="suggestion-icon pink">&lt;/&gt;</span><span><b>Write better code</b><small>Debug, review, and improve</small></span><span class="arrow">↗</span></button>
+          <button class="suggestion" data-prompt="Give me five creative ideas for a project"><span class="suggestion-icon gold">✧</span><span><b>Get inspired</b><small>Explore fresh possibilities</small></span><span class="arrow">↗</span></button>
+        </div>
+      </section>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
